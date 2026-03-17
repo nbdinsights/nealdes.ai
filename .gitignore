@@ -1,0 +1,32 @@
+# Python
+__pycache__/
+*.py[cod]
+*.pyo
+.venv/
+venv/
+*.egg-info/
+dist/
+build/
+.env
+
+# Node
+node_modules/
+frontend/.next/
+frontend/out/
+frontend/.turbo/
+.npm
+
+# Backend static (built output)
+backend/static/
+
+# OS
+.DS_Store
+*.swp
+
+# IDE
+.vscode/
+.idea/
+*.iml
+
+# Alembic
+alembic/__pycache__/

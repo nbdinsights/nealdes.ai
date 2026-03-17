@@ -1,0 +1,10 @@
+[
+  {
+    "name": "OpenClaw Workspace",
+    "description": "Personal AI operations platform — multi-agent orchestration, automations, and workflows.",
+    "stack": ["Python", "Node.js", "Claude"],
+    "github": "https://github.com/nbdinsights",
+    "demo": null,
+    "status": "live"
+  }
+]
